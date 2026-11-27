@@ -82,3 +82,66 @@ The CNN model consists of the following layers:
 **Loss Function:** Sparse Categorical Crossentropy  
 **Epochs:** 5  
 **Batch Size:** 128
+
+## Model Performance
+
+The model achieved the following results on the test dataset:
+
+| Evaluation Metric | Result |
+|---|---:|
+| Test Accuracy | 89.00% |
+| Test Loss | 0.2934 |
+
+The model successfully learned to identify different clothing categories and achieved 89% accuracy on unseen test images.
+
+## Visualizations
+
+### 1. Training History
+
+Displays training and validation accuracy and loss across epochs.
+
+![Training History](training_history.png)
+
+### 2. Confusion Matrix
+
+Shows the comparison between actual and predicted clothing categories.
+
+![Confusion Matrix](confusion_matrix.png)
+
+### 3. Sample Predictions
+
+Displays sample test images with their predicted clothing categories. Green indicates correct predictions, while red indicates incorrect predictions.
+
+![Sample Predictions](sample_predictions.png)
+
+## Project Files
+
+| File Name | Description |
+|---|---|
+| `Task_4_Image_Classification.ipynb` | Complete project source code |
+| `fashion_mnist_cnn_model.keras` | Saved trained CNN model |
+| `training_history.png` | Training and validation graphs |
+| `confusion_matrix.png` | Confusion matrix visualization |
+| `sample_predictions.png` | Sample model predictions |
+| `README.md` | Project documentation |
+
+## Conclusion
+
+In this project, a Convolutional Neural Network was successfully developed to classify clothing images using the Fashion-MNIST dataset.
+
+The model achieved **89% test accuracy**, demonstrating the effectiveness of CNNs in image classification tasks.
+
+This project provided practical experience in deep learning, image preprocessing, CNN architecture, model training, evaluation, and visualization.
+
+## Future Improvements
+
+- Experiment with deeper CNN architectures.
+- Apply data augmentation to improve generalization.
+- Tune hyperparameters to improve accuracy.
+- Test the model on additional image datasets.
+
+## Author
+
+**Aayusha Jagtap**
+
+GitHub: [aayusha-j](https://github.com/aayusha-j)
