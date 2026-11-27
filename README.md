@@ -1,21 +1,29 @@
 # Image Classification Using CNN
 
 ## Project Overview
-This project uses a Convolutional Neural Network (CNN) to classify clothing images from the Fashion-MNIST dataset into 10 different categories.
+
+This project focuses on building an Image Classification model using a Convolutional Neural Network (CNN) to identify different categories of clothing images from the Fashion-MNIST dataset.
+
+The model is developed using TensorFlow and Keras. It learns patterns and features from images and predicts the correct clothing category.
 
 ## Objective
-To develop a deep learning model that can recognize and classify different types of clothing using image data.
+
+The main objective is to develop a deep learning model that can automatically classify clothing images into 10 different categories using CNN.
 
 ## Dataset
-Fashion-MNIST dataset:
-- 60,000 training images
-- 10,000 testing images
-- Image size: 28 × 28 pixels
-- Grayscale images
-- 10 clothing categories
 
-### Categories
-1. T-shirt/top
+**Dataset:** Fashion-MNIST
+
+Fashion-MNIST contains 70,000 grayscale images of clothing items.
+
+- Training images: 60,000
+- Testing images: 10,000
+- Image size: 28 × 28 pixels
+- Number of classes: 10
+
+### Classes
+
+1. T-shirt/Top
 2. Trouser
 3. Pullover
 4. Dress
@@ -24,10 +32,12 @@ Fashion-MNIST dataset:
 7. Shirt
 8. Sneaker
 9. Bag
-10. Ankle boot
+10. Ankle Boot
 
 ## Technologies Used
+
 - Python
+- Google Colab
 - TensorFlow
 - Keras
 - NumPy
@@ -35,64 +45,40 @@ Fashion-MNIST dataset:
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Google Colab
 
 ## Methodology
-1. Loaded the Fashion-MNIST dataset.
-2. Visualized sample clothing images.
-3. Normalized image pixel values.
-4. Built a CNN model.
-5. Trained the model for 5 epochs.
-6. Evaluated model performance.
-7. Generated predictions and a confusion matrix.
-8. Saved the trained model.
 
-## CNN Architecture
-- Convolutional Layer (32 filters)
-- Max Pooling Layer
-- Convolutional Layer (64 filters)
-- Max Pooling Layer
-- Flatten Layer
-- Dense Layer (128 neurons)
-- Dropout Layer (0.3)
-- Output Layer (10 neurons)
+The project follows these steps:
 
-## Model Performance
+1. Import the required Python libraries.
+2. Load the Fashion-MNIST dataset.
+3. Explore and visualize sample images.
+4. Normalize pixel values between 0 and 1.
+5. Reshape images to include the channel dimension.
+6. Build a CNN model.
+7. Train the model using training data.
+8. Evaluate model performance using test data.
+9. Generate a classification report and confusion matrix.
+10. Visualize sample predictions.
+11. Save and reload the trained model.
 
-| Metric | Result |
-|---|---:|
-| Test Accuracy | 89.00% |
-| Test Loss | 0.2934 |
-| Training Epochs | 5 |
+## CNN Model Architecture
 
-The model achieved 89% accuracy on the test dataset.
+The CNN model consists of the following layers:
 
-## Visualizations
+| Layer | Description |
+|---|---|
+| Input Layer | Accepts 28 × 28 grayscale images |
+| Conv2D | 32 filters with ReLU activation |
+| MaxPooling2D | Reduces image dimensions |
+| Conv2D | 64 filters with ReLU activation |
+| MaxPooling2D | Further reduces dimensions |
+| Flatten | Converts feature maps into a 1D vector |
+| Dense | 128 neurons with ReLU activation |
+| Dropout | Reduces overfitting |
+| Output Layer | 10 neurons with Softmax activation |
 
-### Training Performance
-![Training History](training_history.png)
-
-### Confusion Matrix
-![Confusion Matrix](confusion_matrix.png)
-
-### Sample Predictions
-![Sample Predictions](sample_predictions.png)
-
-## Project Files
-- `Task_4_Image_Classification.ipynb`: Complete project implementation.
-- `fashion_mnist_cnn_model.keras`: Trained CNN model.
-- `training_history.png`: Training and validation graphs.
-- `confusion_matrix.png`: Classification performance.
-- `sample_predictions.png`: Sample model predictions.
-
-## Conclusion
-This project demonstrates the application of Convolutional Neural Networks in image classification. The model successfully learned visual patterns from clothing images and achieved 89% test accuracy.
-
-## Future Improvements
-- Experiment with deeper CNN architectures.
-- Apply data augmentation.
-- Improve model accuracy.
-- Explore different optimization techniques.
-
-## Author
-Aayusha Jagtap
+**Optimizer:** Adam  
+**Loss Function:** Sparse Categorical Crossentropy  
+**Epochs:** 5  
+**Batch Size:** 128
