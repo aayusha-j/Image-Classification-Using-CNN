@@ -2,26 +2,26 @@
 
 ## Project Overview
 
-This project focuses on building an Image Classification model using a Convolutional Neural Network (CNN) to identify different categories of clothing images from the Fashion-MNIST dataset.
+This project focuses on classifying clothing images using a Convolutional Neural Network (CNN). The model is trained on the Fashion-MNIST dataset to identify different categories of clothing from grayscale images.
 
-The model is developed using TensorFlow and Keras. It learns patterns and features from images and predicts the correct clothing category.
+The project demonstrates how deep learning and CNNs can be used for image classification.
 
 ## Objective
 
-The main objective is to develop a deep learning model that can automatically classify clothing images into 10 different categories using CNN.
+To build and train a CNN model that can accurately classify clothing images into 10 different categories using the Fashion-MNIST dataset.
 
-## Dataset
+## Dataset Description
 
-**Dataset:** Fashion-MNIST
+The project uses the **Fashion-MNIST dataset**, which contains:
 
-Fashion-MNIST contains 70,000 grayscale images of clothing items.
+- Total Images: 70,000
+- Training Images: 60,000
+- Testing Images: 10,000
+- Image Size: 28 × 28 pixels
+- Image Type: Grayscale
+- Number of Classes: 10
 
-- Training images: 60,000
-- Testing images: 10,000
-- Image size: 28 × 28 pixels
-- Number of classes: 10
-
-### Classes
+### Clothing Categories
 
 1. T-shirt/Top
 2. Trouser
@@ -48,51 +48,70 @@ Fashion-MNIST contains 70,000 grayscale images of clothing items.
 
 ## Methodology
 
-The project follows these steps:
+The following steps were performed in this project:
 
-1. Import the required Python libraries.
-2. Load the Fashion-MNIST dataset.
-3. Explore and visualize sample images.
-4. Normalize pixel values between 0 and 1.
-5. Reshape images to include the channel dimension.
-6. Build a CNN model.
-7. Train the model using training data.
-8. Evaluate model performance using test data.
-9. Generate a classification report and confusion matrix.
-10. Visualize sample predictions.
-11. Save and reload the trained model.
+1. Imported the required Python libraries.
+2. Loaded the Fashion-MNIST dataset.
+3. Explored and visualized sample images.
+4. Normalized pixel values between 0 and 1.
+5. Reshaped images for CNN input.
+6. Built a Convolutional Neural Network model.
+7. Trained the model in two stages.
+8. Evaluated the model using test data.
+9. Generated a classification report and confusion matrix.
+10. Visualized sample predictions.
+11. Saved and reloaded the trained model.
 
 ## CNN Model Architecture
 
 The CNN model consists of the following layers:
 
-| Layer | Description |
+| Layer | Configuration |
 |---|---|
-| Input Layer | Accepts 28 × 28 grayscale images |
-| Conv2D | 32 filters with ReLU activation |
-| MaxPooling2D | Reduces image dimensions |
-| Conv2D | 64 filters with ReLU activation |
-| MaxPooling2D | Further reduces dimensions |
+| Input Layer | 28 × 28 × 1 |
+| Conv2D | 32 filters, 3 × 3, ReLU |
+| MaxPooling2D | 2 × 2 |
+| Conv2D | 64 filters, 3 × 3, ReLU |
+| MaxPooling2D | 2 × 2 |
 | Flatten | Converts feature maps into a 1D vector |
-| Dense | 128 neurons with ReLU activation |
-| Dropout | Reduces overfitting |
-| Output Layer | 10 neurons with Softmax activation |
+| Dense | 128 neurons, ReLU |
+| Dropout | 0.3 |
+| Output Layer | 10 neurons, Softmax |
 
-**Optimizer:** Adam  
-**Loss Function:** Sparse Categorical Crossentropy  
-**Epochs:** 5  
-**Batch Size:** 128
+**Total Trainable Parameters:** 225,034
+
+## Training Configuration
+
+The CNN model was trained in two stages.
+
+### Stage 1: Initial Training
+
+- Epochs: 10
+- Batch Size: 64
+- Validation Split: 10%
+
+### Stage 2: Additional Training
+
+- Epochs: 5
+- Batch Size: 128
+- Validation Split: 10%
+
+### Model Configuration
+
+- Optimizer: Adam
+- Loss Function: Sparse Categorical Crossentropy
+- Activation Function: ReLU and Softmax
 
 ## Model Performance
 
-The model achieved the following results on the test dataset:
+The initial model evaluation reported the following results:
 
-| Evaluation Metric | Result |
+| Metric | Result |
 |---|---:|
 | Test Accuracy | 89.00% |
 | Test Loss | 0.2934 |
 
-The model successfully learned to identify different clothing categories and achieved 89% accuracy on unseen test images.
+The saved model was also reloaded and evaluated, achieving **89.00% test accuracy**.
 
 ## Visualizations
 
@@ -118,27 +137,25 @@ Displays sample test images with their predicted clothing categories. Green indi
 
 | File Name | Description |
 |---|---|
-| `Task_4_Image_Classification.ipynb` | Complete project source code |
+| `Task_4_Image_Classification.ipynb` | Jupyter Notebook containing the complete implementation |
 | `fashion_mnist_cnn_model.keras` | Saved trained CNN model |
-| `training_history.png` | Training and validation graphs |
+| `training_history.png` | Training and validation accuracy and loss graph |
 | `confusion_matrix.png` | Confusion matrix visualization |
-| `sample_predictions.png` | Sample model predictions |
+| `sample_predictions.png` | Sample image predictions |
 | `README.md` | Project documentation |
 
 ## Conclusion
 
-In this project, a Convolutional Neural Network was successfully developed to classify clothing images using the Fashion-MNIST dataset.
+This project successfully demonstrates the use of Convolutional Neural Networks for clothing image classification using the Fashion-MNIST dataset.
 
-The model achieved **89% test accuracy**, demonstrating the effectiveness of CNNs in image classification tasks.
-
-This project provided practical experience in deep learning, image preprocessing, CNN architecture, model training, evaluation, and visualization.
+The trained CNN model achieved 89% test accuracy and was successfully saved and reloaded. The project helped in understanding image preprocessing, CNN architecture, model training, evaluation, and prediction.
 
 ## Future Improvements
 
-- Experiment with deeper CNN architectures.
-- Apply data augmentation to improve generalization.
-- Tune hyperparameters to improve accuracy.
-- Test the model on additional image datasets.
+- Increase model accuracy through hyperparameter tuning.
+- Experiment with different CNN architectures.
+- Train the model for more epochs.
+- Use data augmentation to improve model performance.
 
 ## Author
 
