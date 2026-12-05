@@ -119,20 +119,19 @@ The saved model was also reloaded and evaluated, achieving **89.00% test accurac
 
 Displays training and validation accuracy and loss across epochs.
 
-![Training History](training_history.png)
+![Training History](https://github.com/aayusha-j/Image-Classification-Using-CNN/raw/main/training_history.png)
 
 ### 2. Confusion Matrix
 
 Shows the comparison between actual and predicted clothing categories.
 
-![Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](https://github.com/aayusha-j/Image-Classification-Using-CNN/raw/main/confusion_matrix.png)
 
 ### 3. Sample Predictions
 
 Displays sample test images with their predicted clothing categories. Green indicates correct predictions, while red indicates incorrect predictions.
 
-![Sample Predictions](sample_predictions.png)
-
+![Sample Predictions](https://github.com/aayusha-j/Image-Classification-Using-CNN/raw/main/sample_predictions.png)
 ## Project Files
 
 | File Name | Description |
